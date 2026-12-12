@@ -1,0 +1,24 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Ignore all CSV files (backtest, logs, evaluator outputs, etc)
+*.csv
+**/*.csv
+
+# Ignore data and cache folders
+/data/
+**/data/
+**/cache/
+
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Excel files
+*.xlsx
+*.xls
+
+# Ignore environment files (never commit secrets)
+.env
+**/.env

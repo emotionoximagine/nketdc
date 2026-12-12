@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+rich
+requests
+websockets
+TA-Lib
